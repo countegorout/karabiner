@@ -143,7 +143,7 @@ const rules: KarabinerRules[] = [
       i: bareKey({ key_code: "display_brightness_increment" }),
       k: bareKey({ key_code: "display_brightness_decrement" }),
       l: keyCombination({ description: "Lock screen", key_code: "q", modifiers: ["right_control", "right_command"] }),
-      m: keyCombination({ description: "Toggle microphone mute", key_code: "m", modifiers: ["left_command", "left_control", 'left_option'] }),
+      m: keyCombination({ description: "Toggle Discord microphone mute", key_code: "slash", modifiers: ["left_command", "left_control", 'left_option'] }),
       e: keyCombination({ description: "Exposé", key_code: "down_arrow", modifiers: ["right_control"] }),
       // "D"o not disturb toggle
       d: open(
