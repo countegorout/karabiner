@@ -1,6 +1,6 @@
 import fs from "fs";
 import type { KarabinerRules } from "./types";
-import { createHyperSubLayers, app, open, window, layout, keyCombination, bareKey, changeKeyActionOnExternalKeyboard, changeKeyActionUnlessHyperHeld, changeKeyActionWhenHyperHeld, changeKeyActionWithModifiers, browseFromClipboard } from "./utils";
+import { createHyperSubLayers, app, open, window, layout, keyCombination, bareKey, changeKeyActionOnExternalKeyboard, changeKeyActionUnlessHyperHeld, changeKeyActionWhenHyperHeld, changeKeyActionWithModifiers, searchGoogleFromClipboard, openDictionaryFromClipboard } from "./utils";
 
 const EXTERNAL_KEYBOARD = {
   name: "Monsgeek Keyboard",
@@ -72,7 +72,8 @@ const rules: KarabinerRules[] = [
       // reva
       r: open("https://mail.google.com/mail/u/0/#inbox"),
       i: open("https://instagram.com"),
-      c: browseFromClipboard()
+      c: searchGoogleFromClipboard(),
+      d: openDictionaryFromClipboard()
     },
 
     // o = "Open" applications
