@@ -198,6 +198,7 @@ const rules: KarabinerRules[] = [
       w: keyCombination({ description: "Take a picture of the active window", key_code: "1", modifiers: ["left_command", "left_option", "left_control", "left_shift"] }),
       o: keyCombination({ description: "Open last screenshot editor via Vorssaint", key_code: "8", modifiers: ["left_command", "left_option", "left_control", "left_shift"] }),
       p: keyCombination({ description: "Open clipboard image editor via Vorssaint", key_code: "7", modifiers: ["left_command", "left_option", "left_control", "left_shift"] }),
+      r: keyCombination({ description: "Screen Recording", key_code: "5", modifiers: ["left_command", "left_option", "left_control", "left_shift"] }),
       // like now playing song in spotify
       l: open("raycast://extensions/mattisssa/spotify-player/like?launchType=background"),
       // change spotify output device
