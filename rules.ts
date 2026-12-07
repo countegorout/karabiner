@@ -80,9 +80,9 @@ const rules: KarabinerRules[] = [
     o: {
       // "b" for browser
       b: app("Zen"),
-      n: app("Firefox Developer Edition"),
+      n: app("CotEditor"),
       v: app("Visual Studio Code"),
-      d: app("Vesktop"),
+      d: app("Discord"),
       f: app("Figma"),
       // "h" for help ;(
       h: app("Claude"),
